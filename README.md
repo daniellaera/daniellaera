@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>The truly rich men are the ones who have health, loved ones and a work they love.</p>
+<p>If you have only one smile in you give it to the people you love.</p>
 
-<p>- Maxime Lagace</p>
+<p>- Maya Angelou</p>
