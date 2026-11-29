@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>If you have only one smile in you give it to the people you love.</p>
+<p>Words without actions are the assassins of idealism.</p>
 
-<p>- Maya Angelou</p>
+<p>- Herbert Hoover</p>
