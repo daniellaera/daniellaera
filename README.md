@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Courage is found in unlikely places.</p>
+<p>To affect the quality of the day, that is the highest of arts.</p>
 
-<p>- J.R.R. Tolkien</p>
+<p>- Henry David Thoreau</p>
