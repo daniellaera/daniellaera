@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Never lose hope. Storms make people stronger and never last forever.</p>
+<p>Every blessing ignored becomes a curse.</p>
 
-<p>- Roy T. Bennett</p>
+<p>- Paulo Coelho</p>
