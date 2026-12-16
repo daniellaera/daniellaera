@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>If I persist long enough I will win.</p>
+<p>My guiding principle is this: Guilt is never to be doubted.</p>
 
-<p>- Og Mandino</p>
+<p>- Franz Kafka</p>
