@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>It is our experiences that mold us into who we are...during times of adversity our true character will show.</p>
+<p>Turn your face to the sun, as flowers know how to do.</p>
 
-<p>- Unknown</p>
+<p>- Ming-Dao Deng</p>
