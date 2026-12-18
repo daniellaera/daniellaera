@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>If you do the work you get rewarded. There are no shortcuts in life.</p>
+<p>We are all faced with a series of great opportunities brilliantly disguised as impossible situations.</p>
 
-<p>- Michael Jordan</p>
+<p>- Charles Swindoll</p>
