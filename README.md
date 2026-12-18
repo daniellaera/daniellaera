@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Turn your face to the sun, as flowers know how to do.</p>
+<p>The roots of education are bitter, but the fruit is sweet.</p>
 
-<p>- Ming-Dao Deng</p>
+<p>- Aristotle</p>
