@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Only those who dare to fail greatly can ever achieve greatly.</p>
+<p>Success is getting what you want. Happiness is wanting what you get.</p>
 
-<p>- Robert F. Kennedy</p>
+<p>- Andrew Carnegie</p>
