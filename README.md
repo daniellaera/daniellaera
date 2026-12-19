@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>To be fully alive is to feel that everything is possible.</p>
+<p>In order to be irreplaceable one must always be different.</p>
 
-<p>- Eric Hoffer</p>
+<p>- Coco Chanel</p>
