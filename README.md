@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Success is getting what you want. Happiness is wanting what you get.</p>
+<p>I succeeded by saying what everyone else is thinking.</p>
 
-<p>- Andrew Carnegie</p>
+<p>- Joan Rivers</p>
