@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>We learn by pushing ourselves and finding what really lies at the outer reaches of our abilities.</p>
+<p>Make peace with your inner turmoil.</p>
 
-<p>- Josh Waitzkin</p>
+<p>- Unknown</p>
