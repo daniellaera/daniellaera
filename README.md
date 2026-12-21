@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Make peace with your inner turmoil.</p>
+<p>An un-examined life is not worth living.</p>
 
-<p>- Unknown</p>
+<p>- Socrates</p>
