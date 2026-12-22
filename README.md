@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Motivation gets you going and habit gets you there.</p>
+<p>A different result requires doing something different.</p>
 
-<p>- Zig Ziglar</p>
+<p>- Gary Keller</p>
