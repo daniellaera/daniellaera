@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>A different result requires doing something different.</p>
+<p>Motivation is what gets you started. Habit is what keeps you going.</p>
 
-<p>- Gary Keller</p>
+<p>- Jim Rohn</p>
