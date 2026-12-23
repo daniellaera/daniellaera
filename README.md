@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>We all give up great expectations along the way.</p>
+<p>Simplicity is a difficult thing to achieve.</p>
 
-<p>- Carlos Ruiz Zafon</p>
+<p>- Charlie Chaplin</p>
