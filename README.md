@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>To be calm is the highest achievement of the self.</p>
+<p>Growth comes at the point of resistance.</p>
 
-<p>- Zen Proverb</p>
+<p>- Josh Waitzkin</p>
