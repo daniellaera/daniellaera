@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>A leader is best when people barely know he exists, when his work is done, his aim fulfilled, they will say: we did it ourselves.</p>
+<p>Identify your problems, but give your power and energy to solutions.</p>
 
-<p>- Lao Tzu</p>
+<p>- Tony Robbins</p>
