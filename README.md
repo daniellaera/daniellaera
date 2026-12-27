@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>You can suffer the pain of change or suffer remaining the way you are.</p>
+<p>The future belongs to those who believe in the beauty of their dreams.</p>
 
-<p>- Joyce Meyer</p>
+<p>- Colin R. Davis</p>
