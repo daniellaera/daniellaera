@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Life is what you make it. Always has been, always will be.</p>
+<p>You can suffer the pain of change or suffer remaining the way you are.</p>
 
-<p>- Eleanor Roosevelt</p>
+<p>- Joyce Meyer</p>
