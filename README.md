@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Happiness is not the absence of problems, it's the ability to deal with them.</p>
+<p>A single thread doesn't make a cloth, a single tree doesn't make a forest.</p>
 
-<p>- Steve Maraboli</p>
+<p>- Tibetan Proverb</p>
