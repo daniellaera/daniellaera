@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>A single thread doesn't make a cloth, a single tree doesn't make a forest.</p>
+<p>Freedom is the open window through which pours the sunlight of the human spirit and human dignity.</p>
 
-<p>- Tibetan Proverb</p>
+<p>- Herbert Hoover</p>
