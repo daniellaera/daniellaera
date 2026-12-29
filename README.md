@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Freedom is the open window through which pours the sunlight of the human spirit and human dignity.</p>
+<p>Don't look back - you're not going that way.</p>
 
-<p>- Herbert Hoover</p>
+<p>- Mary Engelbreit</p>
