@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Wisdom is the oneness of mind that guides and permeates all things.</p>
+<p>Rest in reason; move in passion.</p>
 
-<p>- Heraclitus</p>
+<p>- Kahlil Gibran</p>
