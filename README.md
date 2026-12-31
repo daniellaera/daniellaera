@@ -40,6 +40,6 @@ I’m Daniel, a full-stack developer, coder and coffee lover. Keep scrolling and
 
 ## The Daily Quote
 
-<p>Rest in reason; move in passion.</p>
+<p>Sometimes you will never know the value of something, until it becomes a memory.</p>
 
-<p>- Kahlil Gibran</p>
+<p>- Dr. Seuss</p>
